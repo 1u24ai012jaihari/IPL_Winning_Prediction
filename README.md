@@ -67,14 +67,14 @@ Best Model Selection & Saving
 | ![Seaborn](https://img.shields.io/badge/Seaborn-4C72B0?style=flat) | Statistical Plots |
 ---
 ## 📁 Project Structure
-IPL-Prediction/ │ ├── dataset/ │ └── IPL dataset.xlsx # Raw dataset │ ├── IPL Winning Prediction.ipynb # Main Jupyter Notebook │ ├── column_transformer.pkl # Saved Column Transformer ├── label_encoder_target.pkl # Saved Label Encoder ├── logreg_model.pkl # Logistic Regression (Best Model) ├── tree_model.pkl # Decision Tree Model ├── forest_model.pkl # Random Forest Model ├── svm_model.pkl # SVM Model ├── neural_nets_model.pkl # Neural Network Model │ └── README.md
+IPL_Winning_Prediction/ │ ├── dataset/ │ └── IPL dataset.xlsx # Raw dataset │ ├── IPL Winning Prediction.ipynb # Main Jupyter Notebook │ ├── column_transformer.pkl # Saved Column Transformer ├── label_encoder_target.pkl # Saved Label Encoder ├── logreg_model.pkl # Logistic Regression (Best Model) ├── tree_model.pkl # Decision Tree Model ├── forest_model.pkl # Random Forest Model ├── svm_model.pkl # SVM Model ├── neural_nets_model.pkl # Neural Network Model │ └── README.md
 
 ---
 ## 🚀 How to Run
 1. **Clone the repository**
    ```bash
-   git clone https://github.com/your-username/ipl-batting-hand-prediction.git
-   cd ipl-batting-hand-prediction
+   git clone https://github.com/1u24ai012jaihari/IPL_Winning_Prediction.git
+   cd IPL_Winning_Prediction
 Install dependencies
 
 bash
